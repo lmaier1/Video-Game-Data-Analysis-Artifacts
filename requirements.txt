@@ -1,0 +1,6 @@
+datascience
+numpy
+matplotlib
+pandas
+jupyter
+ipykernel
